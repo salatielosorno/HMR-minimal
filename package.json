@@ -1,0 +1,16 @@
+{
+  "name": "hmr-minimal",
+  "version": "0.0.1",
+  "description": "",
+  "main": "dev-server.js",
+  "scripts": {
+    "dev": "node dev-server.js"
+  },
+  "keywords": [],
+  "author": "Salatiel Osorno",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
